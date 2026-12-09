@@ -1,0 +1,15 @@
+story_number,context_sentences,qwen_ending,bertscore_f1,fits_story,same_outcome,review_source
+1,3-4,"She cast her line into the clear blue water, ready to catch the day's catch.",0.8882,yes,no,AI-assisted qualitative review
+1,1-4,"Jasmine spent the afternoon casting her line, feeling the tension and excitement of the moment as she waited for her catch.",0.8806,yes,no,AI-assisted qualitative review
+2,3-4,"Tane sat in the backseat, trying to tune out the lecture, but it was hard to focus on the road.",0.8685,yes,no,AI-assisted qualitative review
+2,1-4,"Tane arrived at school late, but he was determined to make the most of the day.",0.8931,yes,no,AI-assisted qualitative review
+3,3-4,We found a bustling market where we discovered a unique piece of art that we both loved.,0.8937,no,no,AI-assisted qualitative review
+3,1-4,"We found a stand with a variety of albums, and I was able to pick out one that I really liked.",0.9152,yes,unclear,AI-assisted qualitative review
+4,3-4,"She finally got to accomplish her dream, capturing the memories of her journey in every frame.",0.8910,yes,no,AI-assisted qualitative review
+4,1-4,She returned home with cherished memories and a newfound appreciation for the beauty of India.,0.8903,yes,no,AI-assisted qualitative review
+5,3-4,"He continued to play golf, and his boss eventually realized that his best ideas came when he was relaxed and focused on the game.",0.8947,yes,no,AI-assisted qualitative review
+5,1-4,"Donald continued to play golf whenever he needed a fresh idea, and his boss eventually realized that his best creative moments coincided with his golfing sessions.",0.9021,yes,no,AI-assisted qualitative review
+6,3-4,"She stepped into the interview room, feeling confident and ready for the challenge ahead.",0.8860,yes,no,AI-assisted qualitative review
+6,1-4,"Rihanna stepped into the interview room, feeling both confident and slightly anxious, ready to make a great impression.",0.8679,yes,no,AI-assisted qualitative review
+7,3-4,The grandparents then saw her.,0.8975,no,no,AI-assisted qualitative review
+7,1-4,The baby was loved by everyone in the family.,0.9023,yes,no,AI-assisted qualitative review

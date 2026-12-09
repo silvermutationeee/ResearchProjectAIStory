@@ -1,0 +1,22 @@
+metric,condition_or_review,value,unit
+stories_evaluated,both,1000,stories
+endings_generated,both,2000,endings
+mean_bertscore_f1,sentences 3-4,0.8899,BERTScore F1
+median_bertscore_f1,sentences 3-4,0.8889,BERTScore F1
+sd_bertscore_f1,sentences 3-4,0.0161,BERTScore F1
+mean_bertscore_f1,sentences 1-4,0.8925,BERTScore F1
+median_bertscore_f1,sentences 1-4,0.8911,BERTScore F1
+sd_bertscore_f1,sentences 1-4,0.0175,BERTScore F1
+mean_paired_gain,four minus two,+0.0026,BERTScore F1
+paired_bootstrap_95ci_lower,four minus two,+0.0017,BERTScore F1
+paired_bootstrap_95ci_upper,four minus two,+0.0036,BERTScore F1
+higher_score_with_four_sentences,paired,555,stories
+equal_scores,paired,5,stories
+lower_score_with_four_sentences,paired,440,stories
+setup_length_vs_gain,exploratory,-0.08,Spearman rho
+setup_only_ending_word_overlap_vs_gain,exploratory,+0.16,Spearman rho
+fits_story_yes,AI-assisted review,12,endings
+fits_story_no,AI-assisted review,2,endings
+same_outcome_yes,AI-assisted review,0,endings
+same_outcome_no,AI-assisted review,13,endings
+same_outcome_unclear,AI-assisted review,1,endings
